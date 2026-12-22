@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>📋 To-Do List</h1>
+
+        <form id="taskForm">
+            <input type="text" id="task" placeholder="Enter a task..." aria-label="Task">
+            <button type="submit" class="add">+ Add Task</button>
+        </form>
+        <p id="error" role="alert"></p>
+
+        <div class="stats">
+            <p class="total">Total Tasks: <span id="totalCount">0</span></p>
+            <p class="done">✅ Completed: <span id="completedCount">0</span></p>
+        </div>
+
+        <ul id="taskList"></ul>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
